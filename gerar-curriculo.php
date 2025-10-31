@@ -1,3 +1,4 @@
+
 <?php
 // Recebe os dados do formulário
 $nome = $_POST['nome'];
